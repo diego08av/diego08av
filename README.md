@@ -1,16 +1,18 @@
-## Hi there 👋
+# Diego Araujo Vasconcelos
 
-<!--
-**diego08av/diego08av** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de **Engenharia Mecânica na Universidade Federal de Sergipe (UFS)**, com projetos de programação, aplicações web e inteligência artificial.
 
-Here are some ideas to get you started:
+Desenvolvo ferramentas para organização de estudos, aplicações experimentais de engenharia e jogos interativos.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Áreas de interesse
+
+- Engenharia e análise de dados.
+- Desenvolvimento web com JavaScript, TypeScript e React.
+- Aplicações em Python e APIs com FastAPI.
+- Jogos e simulações com Pygame.
+
+## Portfólio
+
+Meus projetos incluem **MecHub**, **Órbita**, **Caverna do Dragão**, **Football Draft**, **Engenharia Arcade** e **Bomb Beach**.
+
+Cada projeto apresenta suas funcionalidades, tecnologias, instruções de execução e limitações. Os trabalhos acadêmicos e materiais derivados mantêm os créditos de suas respectivas equipes e fontes.
