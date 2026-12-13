@@ -1,8 +1,10 @@
 # Diego Araujo Vasconcelos
 
-Estudante de **Engenharia Mecânica na Universidade Federal de Sergipe (UFS)**. Desenvolvo aplicações web, ferramentas de estudo e projetos em Python, com interesse em inteligência artificial e simulação.
+Estudante de **Engenharia Mecânica na Universidade Federal de Sergipe (UFS)**. Uso programação para transformar ideias em ferramentas de estudo, aplicações web, jogos e soluções experimentais de engenharia.
 
-## Projetos
+Meu interesse está na conexão entre **engenharia, software e inteligência artificial**: entender um problema, construir uma solução e aprimorá-la na prática.
+
+## Projetos em destaque
 
 | Projeto | Aplicação | Tecnologias |
 | --- | --- | --- |
@@ -12,11 +14,16 @@ Estudante de **Engenharia Mecânica na Universidade Federal de Sergipe (UFS)**. 
 | [Soccer Draft](https://github.com/diego08av/soccer-draft) | Leilão de jogadores e campeonato multiplayer | React, TypeScript, FastAPI, WebSocket |
 | [Engenharia Arcade](https://github.com/diego08av/engenharia-arcade) | Coletânea de jogos com campanha, conquistas e progresso local | Python, Pygame |
 | [Bomb Beach](https://github.com/diego08av/bomb-beach) | Jogo de arena com bots e multiplayer local | Python, Pygame |
-| [SaúdeIA](https://github.com/diego08av/saude-ia) | Classificação de textos fictícios para uso educacional | Python, FastAPI |
-| [Flappy Bird](https://github.com/diego08av/flappy-bird) | Projeto acadêmico de programação de jogos | Python, Pygame |
 
-## Desenvolvimento
+## Estudos e referências
 
-Trabalho com **Python**, **JavaScript**, **TypeScript**, **React**, APIs e persistência de dados. Meus projetos exploram a conexão entre Engenharia Mecânica e software, com aplicações práticas para estudo, análise e interação.
+- **[SaúdeIA](https://github.com/wilson-luciano/saudeia)** — projeto e material didático do **professor Wilson Luciano**, da disciplina Programação para Engenharia Mecânica, DMEC/UFS. A [cópia de estudo](https://github.com/diego08av/saude-ia) no meu perfil preserva essa autoria e não é apresentada como projeto autoral meu.
+- **[Flappy Bird](https://github.com/wilson-luciano/flappybird)** — projeto didático de referência do professor Wilson Luciano, com [cópia acadêmica](https://github.com/diego08av/flappy-bird) para estudo de Python e Pygame.
+
+## Tecnologias e interesses
+
+**Python · JavaScript · TypeScript · React · FastAPI · SQL · Git**
+
+Interesses: aplicações de IA na engenharia, análise de dados, simulações e desenvolvimento de interfaces. Valorizo soluções claras, documentação útil e evolução contínua por meio de projetos.
 
 Os repositórios incluem instruções de execução e suas limitações. Projetos acadêmicos e materiais derivados preservam os créditos das equipes e das fontes originais. As aplicações experimentais de engenharia e saúde têm finalidade educacional e não substituem avaliação profissional.
