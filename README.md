@@ -15,11 +15,6 @@ Meu interesse está na conexão entre **engenharia, software e inteligência art
 | [Engenharia Arcade](https://github.com/diego08av/engenharia-arcade) | Coletânea de jogos com campanha, conquistas e progresso local | Python, Pygame |
 | [Bomb Beach](https://github.com/diego08av/bomb-beach) | Jogo de arena com bots e multiplayer local | Python, Pygame |
 
-## Estudos e referências
-
-- **[SaúdeIA](https://github.com/wilson-luciano/saudeia)** — projeto e material didático do **professor Wilson Luciano**, da disciplina Programação para Engenharia Mecânica, DMEC/UFS. A [cópia de estudo](https://github.com/diego08av/saude-ia) no meu perfil preserva essa autoria e não é apresentada como projeto autoral meu.
-- **[Flappy Bird](https://github.com/wilson-luciano/flappybird)** — projeto didático de referência do professor Wilson Luciano, com [cópia acadêmica](https://github.com/diego08av/flappy-bird) para estudo de Python e Pygame.
-
 ## Tecnologias e interesses
 
 **Python · JavaScript · TypeScript · React · FastAPI · SQL · Git**
