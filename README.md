@@ -1,6 +1,6 @@
 # Diego Araujo Vasconcelos
 
-Estudante de **Engenharia Mecânica na Universidade Federal de Sergipe (UFS)**. Uso programação para transformar ideias em ferramentas de estudo, aplicações web, jogos e soluções experimentais de engenharia.
+Estudante de **Engenharia Mecânica na Universidade Federal de Sergipe (UFS)**. Uso programação para transformar ideias em assistentes de IA, ferramentas de estudo, aplicações web, jogos e soluções experimentais de engenharia.
 
 Meu interesse está na conexão entre **engenharia, software e inteligência artificial**: entender um problema, construir uma solução e aprimorá-la na prática.
 
@@ -8,6 +8,7 @@ Meu interesse está na conexão entre **engenharia, software e inteligência art
 
 | Projeto | Aplicação | Tecnologias |
 | --- | --- | --- |
+| [J.A.R.V.I.S. Lite](https://github.com/diego08av/jarvis-lite) | Assistente pessoal de IA em tempo real com voz, visão de tela, navegador autônomo e HUD desktop | Python, FastAPI, React, Gemini Live |
 | [MecHub](https://github.com/diego08av/mechub) | Análise experimental de ocorrências mecânicas, usinagem e vibração | Python, FastAPI, React |
 | [Órbita](https://github.com/diego08av/orbita-estudos) | Planejamento, foco, flashcards e revisão de estudos | JavaScript, Supabase |
 | [Caverna do Dragão](https://github.com/diego08av/caverna-estudos) | Organização de estudos e preparação para concursos | JavaScript, Cloudflare Workers, D1 |
